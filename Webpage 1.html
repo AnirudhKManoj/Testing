@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fashion Hub</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background:#eeeeee;
+    margin:0;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#222;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.navbar ul li{
+    cursor:pointer;
+}
+
+/* Hero Section */
+
+.hero{
+    text-align:center;
+    background:#dddddd;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:36px;
+}
+
+.hero p{
+    color:#555;
+}
+
+/* Products */
+
+.products{
+    padding:40px;
+}
+
+.products h2{
+    margin-bottom:20px;
+}
+
+.product-grid{
+    display:flex;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:6px;
+    padding:15px;
+    text-align:center;
+    width:200px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    border-radius: 5px;
+}
+
+.price{
+    font-weight:bold;
+    margin:10px;
+}
+
+button{
+    background:#222;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+/* Footer */
+
+.footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+<h2>Fashion Hub</h2>
+
+<ul>
+<li>Home</li>
+<li>Men</li>
+<li>Women</li>
+<li>Kids</li>
+<li>Contact</li>
+</ul>
+</div>
+
+<!-- Hero Section -->
+
+<div class="hero">
+<h1>New Fashion Collection</h1>
+<p>Upgrade your style today</p>
+</div>
+
+<!-- Products -->
+
+<div class="products">
+
+<h2>Products</h2>
+
+<div class="product-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+<h3>T-Shirt</h3>
+<p class="price">₹799</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c">
+<h3>Dress</h3>
+<p class="price">₹1499</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+<h3>Jacket</h3>
+<p class="price">₹1999</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+<h3>Jeans</h3>
+<p class="price">₹1299</p>
+<button>Buy Now</button>
+</div>
+
+</div>
+</div>
+
+<!-- Footer -->
+
+<div class="footer">
+© 2026 Fashion Hub | Contact: fashionhub@gmail.com
+</div>
+
+</body>
+</html>
